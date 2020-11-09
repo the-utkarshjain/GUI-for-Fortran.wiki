@@ -1,3 +1,8 @@
+|  **Version** |  **Date** | **Description** |
+|---|---|---|
+|  v1.0 |  Nov 9, 2020 | Release 1  |
+
+
 ## 1. Introduction
 This document contains specifics about the design of our application named **GUI-for-Fortran**. It will describe how the application works and will explain the technologies used to develop the application.
 
