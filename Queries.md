@@ -1,0 +1,1 @@
+These are things not made clear by the requirements.
