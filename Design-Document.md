@@ -56,4 +56,4 @@ The main functionality of the application is implemented in git_main.py and gui_
 ## 5. Next Steps
 The application is **under development** and as of now only supports forward modeling. In the future release, support for backward modeling will be implemented.
 <br /> <br />
-Please refer to the [user manual](https://github.com/the-utkarshjain/File-Stats/wiki/User-Manual) to get directions for installing and running the application.
+Please refer to the [user manual](https://github.com/the-utkarshjain/GUI-for-Fortran/wiki/User-Manual) to get directions for installing and running the application.
