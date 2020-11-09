@@ -4,6 +4,4 @@
 3. Open terminal and execute with `python3 gui_main.py`
 4. The application window will appear on the screen.
 
-## User Interface* 
-
 
