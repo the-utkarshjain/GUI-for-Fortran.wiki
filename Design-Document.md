@@ -51,7 +51,7 @@ GUI-for-Fortran takes requires some input files and the executable file. It gene
 * The files are not updating or modifying during the loading time.
 
 ## 4. Structure
-The main functionality of the application is implemented in git_main.py and gui_func.py. Most of the GUI rendering is implemented in gui_base.py. Enough comments are provided with each function to give the idea of what they are being used for.
+The main functionality of the application is implemented in gui_main.py and gui_func.py. Most of the GUI rendering is implemented in gui_base.py. Enough comments are provided with each function to give the idea of what they are being used for.
 
 ## 5. Next Steps
 The application is **under development** and as of now only supports forward modeling. In the future release, support for backward modeling will be implemented.
