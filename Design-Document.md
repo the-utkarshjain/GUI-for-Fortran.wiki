@@ -45,5 +45,5 @@ GUI-for-Fortran takes input as input files and the executable files and outputs 
 * The files are not updating or modifying during the loading time.
 
 ## 4. Structure
- The main functionality of the application is implemented in git_main.py. Enough comments are provided with each function to give the idea of what they are being used for.  <br /> 
+ The main functionality of the application is implemented in gui_main.py. Enough comments are provided with each function to give the idea of what they are being used for.  <br /> 
 Please refer to the [user manual](https://github.com/the-utkarshjain/GUI-for-Fortran/wiki/User-Manual) for the installation guide and to see how the various components in the GUI are used.
