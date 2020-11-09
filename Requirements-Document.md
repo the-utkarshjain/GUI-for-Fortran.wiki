@@ -1,8 +1,8 @@
-## Requirements Document
 
-This software has two parts, forward modelling and parameter estimation.
 
-# Forward Modelling
+This software has two parts, forward modeling and parameter estimation.
+
+## Forward Modelling
 
 Should provide an interface for running a FORTRAN executable and plotting the output.
 It should contain a GUI which
@@ -13,7 +13,7 @@ It should contain a GUI which
 •	Display the output as line graph with respect to time (available in one of the input files)
 
 
-# Parameter Estimation
+## Parameter Estimation
 
 
 
