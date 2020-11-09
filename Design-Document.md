@@ -28,7 +28,8 @@ The input files contain important information like the experimental data, observ
 
 The modeling software is executed in a non-blocking manner within a child thread to keep the GUI interactive at all times. As soon as the child thread finished the execution, it notifies the parent and exits; at which point the graphs are plotted and displayed. Each input file is saved with its fingerprint which is used to check if the file is modified or not. This saves the application from re-running if no changes in the input files are detected, hence saving computational resources. 
 
-All of the graphs and information are displayed in separate tabs to keep things neat and organized. The following list provides a description for each tab:<br />
+All of the graphs and information are displayed in separate tabs to keep things neat and organized. The following list provides a description for each tab:
+<br />
 * `Experimental Plot`:  Shows the  Concentration-Time Graphs of the experimental data.
 * `Simulation Plot`: Shows the  Concentration-Time Graphs of the simulated data.
 * `Dual Plot`: Shows a combined experimental and simulation plot for easy comparison.
