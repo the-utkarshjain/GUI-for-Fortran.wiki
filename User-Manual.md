@@ -1,4 +1,4 @@
-GUI-for-Fortran is a simple and easy to use application to run forward/backward modeling of ground-water in saturated areas. The application allows in-app modification of the input files which makes the software interaction and modeling seamless. Different components of the GUI are segregated in separate tabs to keep the design simple yet intuitive. The GUI is crafted in a way to bring forth everything you need. The minimal design attenuates disturbances so that you can concentrate on your work.
+GUI-for-Fortran is a simple and easy to use application to run forward/backward modeling of ground-water in saturated areas. The application allows in-app modification of the input files which makes the software interaction and modeling seamless. Different components of the GUI are segregated in separate tabs to keep the design simple yet intuitive. We have reduced the visual complexity to keep the focus on the user's content.
 
 ## Installation Guide
 **NOTE:** This application is meant to run only on windows. No other OS is supported.
