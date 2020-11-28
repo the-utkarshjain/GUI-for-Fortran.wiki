@@ -56,11 +56,9 @@ GUI-for-Fortran requires input files and the model executable file to run proper
 No special algorithms were used or designed while developing this application. Python dictionaries and lists are the major data structures used for storing different variables. Dictionary provides an easy way to store and access key:value pairs and are used to keep track of all the variables. Lists are useful to store an array of values, such as the time-series data, which is later used for plotting the graphs.
 
 ### *3.4 Scalability and Ease-of-Use*
-Scalability is one of the key considerations we kept in mind while developing this application. The code is written in a way to reduce redundancy as much as possible to keep the application light on the RAM. The modeling software is a CPU-intensive process, hence to save computational resources we have kept track of the digital fingerprint of each input file. The models are blocked from re-running if no changes are found in the fingerprint i.e no changes are found in the input files. All the models are executed as a subprocess to keep the GUI free, thus making it more interactive. 
+Scalability is one of the key considerations we kept in mind while developing this application. The code is written in a way to reduce redundancy as much as possible to keep the application light on the RAM. The modeling software is a CPU-intensive process, hence to save computational resources we have kept track of the digital fingerprint of each input file. The models are blocked from re-running if no changes are found in the fingerprint i.e no changes are found in the input files. All the models are executed as a subprocess to keep the GUI free, thus making it more interactive. **The modeling may take more or less time depending on the size of the input file.**
 
-The GUI was designed after many days of diligent research to make it as user-centered and user-friendly as possible. Our GUI fulfills **Jakob Nielsen's 10 usability heuristics** for user interface design and yes, we did keep **Grudin's paradox** in mind.
- 
-**NOTE:** The modeling may take more or less time depending on the size of the input file.
+The GUI was designed after many days of diligent research to make it as user-centered and user-friendly as possible. Our GUI fulfills **Jakob Nielsen's 10 usability heuristics** for user interface design and yes, we did keep **Grudin's paradox** in mind. Different components of the GUI are segregated in separate tabs to keep the design simple yet intuitive. We have reduced the visual complexity to keep the focus on the user's content.
 
 ### *3.5 Libraries*
 * [PySimpleGUI](https://pypi.org/project/PySimpleGUI/): PySimpleGUI is a Python package that enables Python programmers of all levels to create GUIs.
