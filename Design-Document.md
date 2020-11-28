@@ -30,28 +30,38 @@ The GUI displays the following information:
 
 ### *3.1 Working*
 
-As soon as the application starts, it gives five different modes to choose from. Each mode has its own pre-defined default values which cannot be changed by the user. The user is expected to fill in the rest of the unset values before proceeding. All these values are crucial for the software to run and cannot be left empty. The `Fill automatically` button provides the functionality to fill the values automatically from the input files. The user is prompted with an error message if the user forgets to fill any value. After the `Next` button is pressed, the plotter-optimizer console is displayed where the user can run the forward/parameter-estimation modeling and visualize the data.
+As soon as the application starts, it gives five different modes to choose from. Each mode has its own pre-defined default values which cannot be changed by the user. The user is expected to fill in the rest of the unset values before proceeding. All these values are crucial for the forward/parameter-estimation modeling to run and cannot be left empty. The `Fill automatically` button provides the functionality to fill the values automatically from the input files. All the variables are stored in the form of a dictionary for easy and fast access. The user is prompted with an error message if the user forgets to fill any value. After the `Next` button is pressed, the plotter-optimizer console is displayed where the user can run the forward/parameter-estimation modeling and visualize the data.
 
-On the plotter-optimizer console, the user can run the forward modeling or choose to execute the parameter estimation model. Pressing the `Run/Refresh` button executes the forward modeling software as a subprocess. The `PE Mode` button lets the user run the parameter-estimation model. Pressing the `PE Mode` button presents the user with the option of choosing different variables as "Determined" or "Initial Guess". Values of initial guesses need to be provided by the user before proceeding. Pressing `Submit` would run the parameter-estimation model as a subprocess. K-L statistics and values of estimated parameters are displayed after the model's successful execution
+***
+**Forward Modeling** <br />
 
-Forward/parameter-estimation generates output files containing important information like the experimental data, observation distances, time-steps, statistics, etc. Files containing the time-series data are parsed and stored in form of lists which are used for plotting the graphs. Files containing the statistics and estimated parameters are displayed as such on the GUI.
+Pressing the `Run/Refresh` button on the plotter-optimizer console executes the forward modeling executable as a subprocess. The software generates an OUTPUT.dat file that stores the concentration-vs-time data points. This file is parsed and the data is stored in a form of a list which is used to plot the graphs.
 
-The forward/parameter-estimation models are executed in a non-blocking manner within a child thread to keep the GUI interactive at all times. As soon as the child thread finished the execution, it notifies the parent and exits; at which point the generated data is displayed.
+Different graphs and information are displayed in separate tabs to keep things neat and organized. The description of the information displayed on each tab is available on [user manual](https://github.com/the-utkarshjain/GUI-for-Fortran/wiki/User-Manual#21-forward-modeling).
 
-In the case of forward modeling, all of the graphs and information are displayed in separate tabs to keep things neat and organized. The following list provides a description for each tab:
-<br />
-* `Experimental Plot`:  Shows the  Concentration-Time Graphs of the experimental data.
-* `Simulation Plot`: Shows the  Concentration-Time Graphs of the simulated data.
-* `Dual Plot`: This shows a combined experimental and simulation plot for easy comparison.
-* `Edit Variables`: Provides an editor where the user can search a particular variable and modify its value.
-* `Experimental Data`: Provides the functionality to edit the timestamps and base values. Also allows copy-pasting data from outside.
+***
+**Parameter Estimation** <br />
 
-In the case of the parameter-estimation model, the K-L statistics and estimated parameters are displayed in two separate windows to keep things neat and simple. 
+The `PE Mode` button lets the user run the parameter-estimation model. Pressing the `PE Mode` button presents the user with the option of choosing different variables as "Determined" or "Initial Guess". Values of initial guesses need to be provided by the user before proceeding. After this, the user is asked to fill the upper bound and lower bound for all the "Initial Guess" variables. Pressing `Submit` would run the parameter-estimation model as a subprocess. Successful execution of the model generates a test.rec file which contains the estimated parameter values and K-L statistics information. These values are displayed in two separate windows to keep the distinction clear.
+***
+**NOTE:** The forward/parameter-estimation models are executed in a non-blocking manner within a child thread to keep the GUI interactive at all times. As soon as the child thread finished the execution, it notifies the parent and exits; at which point the generated data is displayed.
+
+A more detailed working of the modeling software is available on [this link.](https://drive.google.com/file/d/1W-jfHyDNaAymN6jDPFqDu4Hduy0FDnwp/view?usp=drivesdk)
 
 ### *3.2 External Data*
 GUI-for-Fortran takes requires input files and the model executable file to run properly.  All of the input files and executables should be provided by the user.
 
-### *3.3 Libraries*
+### *3.3 Algorithms and Data Structures*
+No special algorithms were used or developed while developing this application. Python dictionaries and lists are the major data structures used for storing different variables. Dictionary provides an easy way to store and access key:value pairs and are used to keep track of all the variables. Lists are useful to store an array of values, such as the time-series data, which is later used for plotting the graphs.
+
+### *3.4 Scalability and Ease-of-Use*
+Scalability is one of the key considerations we kept in mind while developing this application. The code is written in a way to reduce redundancy as much as possible to keep the application light on the RAM. The modeling software is a CPU-intensive process and hence to save computational resources we have kept track of the digital fingerprint of each input file. The models are blocked from re-running if no changes are found in the fingerprint. All the models are executed as a subprocess to keep the GUI free, thus making it more interactive. 
+
+The GUI was designed after many days of diligent research to make it as user-centered and user-friendly as possible. Our GUI fulfills Jakob Nielsen's 10 usability heuristics for user interface design and yes, we did keep Grudin's paradox in mind.
+ 
+**NOTE:** The modeling may take more or less time depending on the size of the input file.
+
+### *3.5 Libraries*
 * [PySimpleGUI](https://pypi.org/project/PySimpleGUI/): PySimpleGUI is a Python package that enables Python programmers of all levels to create GUIs.
  
 * [Matplotlib](https://matplotlib.org/): Matplotlib is a plotting library for the Python programming language. This library is used in the application to plot the concentration-time graphs. 
@@ -59,9 +69,6 @@ GUI-for-Fortran takes requires input files and the model executable file to run 
 * [Numpy](https://numpy.org/doc/stable/): The library contains a multidimensional array and matrix data structures that are used in the interface.
 
 * Others: threading, hashlib, subprocess.
-
-### *3.4 Assumptions*
-* The files are not updating or modifying during the loading time.
 
 ## 4. Structure
 The main functionality of the application is implemented in gui_main.py and gui_func.py. Most of the GUI rendering is implemented in gui_base.py. Enough comments are provided with each function to give the idea of what they are being used for.
