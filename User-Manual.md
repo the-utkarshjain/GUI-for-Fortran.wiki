@@ -45,32 +45,27 @@ Pressing the `Run/Refresh` button would run the forward modeling. All the genera
 
 **NOTE:** The paths for the input files and the executable are hardcoded within the software as per your requirements. Please place all the necessary files within this application's folder.
 
-<div align="center">
-<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Experimental_Plot.png" width="500"/><br>
-<b>Fig 3:</b> Tab displaying time-series plot <br>
-<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Experimental_Data.png" width="500"/><br>
-<b>Fig 4:</b> Variable editing tab
-</div>
+| | |
+|---|---|
+|  ![](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Experimental_Plot.png) |  ![](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Experimental_Data.png) |
+|  <div align="center"><b>Fig 3:</b> Tab displaying time-series plot</div> |  <div align="center"><b>Fig 4:</b> Variable editing tab</div> |
 
 ## 2.2.3. Parameter Estimation  
 
 As soon as you press the `PE Mode` on the Plotter/Optimizer console a variable setting window (*fig. 5*) will show up in front of you. Each displayed variable is given a checkbox from which you must choose "Determined" or "Initial Guess". For all the variables selected as "Initial Guess", you must provide an initial guess. After clicking the `Submit` button, you will be directed to the bound settings window (*fig. 6*) where you should enter the lower and upper bound for all the variables chosen as "Initial Guess".
 
-<div align="center">
-<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Variable_Settings.png" width="500"/><br>
-<b>Fig 5:</b> Setting variables <br>
-<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Bound_Settings.png" width="500"/><br>
-<b>Fig 6:</b> Bounding "Initial Guess" variables
-</div>
+| | |
+|---|---|
+|  ![](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Variable_Settings.png) |  ![](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Bound_Settings.png) |
+|  <div align="center"><b>Fig 5:</b> Setting variables</div> |  <div align="center"><b>Fig 6:</b> Bounding "Initial Guess" variables</div> |
 
-<br />Clicking the `Submit` button on the bound setting window will then run the parameter-estimation model. Assuming the modeling runs without any error, the KL information statistics will be displayed (*fig. 7*). After viewing the statistics, close the window to view the estimated parameters with their confidence limits (*fig. 8*)
+Clicking the `Submit` button on the bound setting window will then run the parameter-estimation model. Assuming the modeling runs without any error, the KL information statistics will be displayed (*fig. 7*). After viewing the statistics, close the window to view the estimated parameters with their confidence limits (*fig. 8*)
 
-<div align="center">
-<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/KL-Information-Statistics.png" width="500"/> <br>
-<b>Fig 7:</b> KL Information Statistics <br>
-<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Parameter_Estimation.png" width="500"/> <br>
-<b>Fig 8:</b> Estimated parameters and their confidence limits
-</div>
+| | |
+|---|---|
+|  ![](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/KL-Information-Statistics.png) |  ![](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Parameter_Estimation.png) |
+|  <div align="center"><b>Fig 7:</b> KL Information Statistics</div> |  <div align="center"><b>Fig 8:</b> Estimated parameters and their confidence limits</div> |
+
 
 ## Video
 [Watch the video!](https://www.youtube.com/watch?v=yitUJjIjMNo&t)
