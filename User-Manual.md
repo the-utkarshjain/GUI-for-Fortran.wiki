@@ -1,6 +1,6 @@
 Welcome to the GUI-for-Fortran application. This document will walk you through the installation procedure and the application user interface.
 
-## 1. Installation Guide
+# 1. Installation Guide
 **NOTE:** This application is meant to run only on windows. No other OS is supported.
 1. Clone this repo: `git clone https://github.com/the-utkarshjain/GUI-for-Fortran.git`
 2. Navigate to **GUI-for-Fortran** folder in your terminal.
@@ -8,8 +8,8 @@ Welcome to the GUI-for-Fortran application. This document will walk you through 
 3. Run: `python gui_main.py` (python version >= 3.7)
 4. The application window will appear on the screen.
 
-## 2. User Interface
-## 2.1 Selecting mode
+# 2. User Interface
+## 2.1 Getting Started - Mode Selection
 Once your application is up and running, this is the first page you will see. This starting page offers you five different modes to choose from.
 <p align="center">
 <img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/First_Image.png" width="550"/><br>
@@ -66,6 +66,16 @@ Clicking the `Submit` button on the bound setting window will then run the param
 |  ![](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/KL-Information-Statistics.png) |  ![](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Parameter_Estimation.png) |
 |  <div align="center"><b>Fig 7:</b> KL Information Statistics</div> |  <div align="center"><b>Fig 8:</b> Estimated parameters and their confidence limits</div> |
 
+# Customer Support
+In case you face any difficulty or need additional support, please contact us at:
 
-## Video
+| Domain | Contact         |
+| ------- | ------------------ |
+| GUI Functionality     | b17072@students.iitmandi.ac.in (Abhishek Bhardwaj) |
+| GUI Design  | b17046@students.iitmandi.ac.in (Jhalak Choudhary) |
+| Others  | b17029@students.iitmandi.ac.in (Utkarsh Jain) |
+
+You can also opt to open an issue at our [issues page](https://github.com/the-utkarshjain/GUI-for-Fortran/issues).
+
+# Video
 [Watch the video!](https://www.youtube.com/watch?v=yitUJjIjMNo&t)
