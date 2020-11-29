@@ -1,71 +1,73 @@
-GUI-for-Fortran is a simple and easy to use application to run forward/backward modeling and Parameter Estimation of ground-water in saturated areas. The application allows in-app modification of the input files which makes the software interaction and modeling seamless. Different components of the GUI are segregated in separate tabs to keep the design simple yet intuitive. We have reduced the visual complexity to keep the focus on the user's content.
+Welcome to the GUI-for-Fortran application. This document will walk you through the installation procedure and the application user interface.
 
 ## 1. Installation Guide
 **NOTE:** This application is meant to run only on windows. No other OS is supported.
-1. Clone this repo using `git clone https://github.com/the-utkarshjain/GUI-for-Fortran.git`
-2. Go to the folder **GUI-for-Fortran** where you have cloned the repo.
-3. Open a terminal and execute with `python gui_main.py` (python version >= 3.7)
+1. Clone this repo: `git clone https://github.com/the-utkarshjain/GUI-for-Fortran.git`
+2. Navigate to **GUI-for-Fortran** folder in your terminal.
+3. Run: `pip install requirements.txt`
+3. Run: `python gui_main.py` (python version >= 3.7)
 4. The application window will appear on the screen.
 
-## 2. First Part of GUI: Forward Modelling
-## 2.1 Initial Window
-The Initial Window offers users five modes of different solute transport models namely `ADE`, `MIM`, `MPNE`, `DADE` and `TPNE`. The user has to select the mode and has to give input to the non-default values.
-The predefined values are shown in green color and can not be edited by the user.
-Or the user can also select the "Fill Automatically" option which will fill raw values or initial guess values providing a starting point for the users. <br>
+## 2. User Interface
+## 2.1 Selecting mode
+Once your application is up and running, this is the first page you will see. This starting page offers you five different modes to choose from.
 <p align="center">
-<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/First_Image.png" width="600" height="500"/><br>
+<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/First_Image.png" width="550"/><br>
+<b>Fig 1: </b> Starting Page
 </p>
-After clicking the "Next" button user will be directed to the "Plotter/Optimiser GUI" window.
 
-## 2.2 "Plotter/Optimiser GUI" window
-The Window is divided into a total of four tabs to show the output: Experimental Plot, Simulation Plot, Dual Plot and Experimental Data
+Each mode has its own set of pre-defined default values (**colored in green**) which cannot be changed. You must provide the remaining unset values manually or you can choose to use the "Fill Automatically" button which will fill all the values for you. <br>
 
+After clicking the "Next" button you will be directed to the "Plotter/Optimiser GUI" console where you can run the modeling.
+
+## 2.2 Plotter/Optimiser GUI
+Assuming you provided all the values in the previous step, which if you don't will show an error message, you will be directed to the plotter/optimizer console (*fig. 2*). There are two buttons provided for the user to run forward and parameter-estimation modeling. The functionality of each button is as follows:
+
+1. `Run/Refresh`: Pressing this button would run forward modeling.
+2. `PE Mode`: Pressing this button would run parameter-estimation modeling.
+
+In addition to this, there is a log window at the bottom of the console which displays the logs generated while running the modeling. This will keep you updated with the progress of the system.
+
+<p align="center">
+<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Empty_GUI.png" width="550"/><br>
+<b>Fig 2: </b> Plotter/Optimizer Console
+</p>
+
+### 2.2.1 Forward Modeling
+
+The console is divided into a total of four tabs: three to display the output and the remaining one for editing the time-series data. Description for each tab is as follows: 
 1. **Experimental Plot**:  Shows the  Concentration-Time Graphs of the experimental data.
 2. **Simulation Plot**: Shows the  Concentration-Time Graphs of the simulated data.
 3. **Dual Plot**: Shows a combined experimental and simulation plot for easy comparison.
-4. **Experimental Data**: Provides the functionality to edit the timestamps and base values. Also allows copy-pasting data from outside.
+4. **Experimental Data**: Lets you edit the timestamps and base values. You can also copy-paste data from any other file for eg., .csv, .xlxs, etc.
 
-The Input files and exe file addresses are set as default and the GUI also provides a log window that displays the logs generated during runtime to keep the user updated with any process occurrence in real-time.
+Pressing the `Run/Refresh` button would run the forward modeling. All the generated graphs are displayed in their respective tabs (*fig. 3*) as mentioned above. You can edit the input data in the `Experimental Data` tab (*fig. 4*) as per your requirement, after which you are required to press the `Run/Refresh` button to refresh the graphs.
 
-There are two buttons provided for the user to execute files and obtain plots and to switch to Parameter Estimation mode. The functionality of each button is as follows:
+**NOTE:** The paths for the input files and the executable are hardcoded within the software as per your requirements. Please place all the necessary files within this application's folder.
 
-`Run/Refresh`: Press this button to update the graphs and variables the values after uploading/modifying the data corresponding to the mode initially selected by the user.<br>
-`PE Mode`: To edit parameters.
+<div align="center">
+<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Experimental_Plot.png" width="500"/>
+<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Experimental_Data.png" width="500"/><br>
+<b>Fig 3:</b> Tab displaying time-series plot &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; <b>Fig 4:</b> Variable editing tab
+</div>
 
-After clicking "Run Refresh" graphs with initially selected mode will be plotted<br>
-<p align="center">
-<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Experimental_Plot.png" width="600" height="500"/><br>
-</p>
-In addition to this, the data can also be changed within the GUI. 
-Go to the `Experimental Data` tab and change the base concentration values and timestamp values data as per your requirement. Once all the necessary updates are made, press the `Run/Refresh` button to plot the output with the required data.
-<p align="center">
-<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Experimental_Data.png" width="600" height="500"/><br>
-</p>
+## 2.2.3. Parameter Estimation  
 
-## 3. Second Part of GUI:  PE Mode(Parameter Estimation mode)  
+As soon as you press the `PE Mode` on the Plotter/Optimizer console a variable setting window (*fig. 5*) will show up in front of you. Each displayed variable is given a checkbox from which you must choose "Determined" or "Initial Guess". For all the variables selected as "Initial Guess", you must provide an initial guess. After clicking the `Submit` button, you will be directed to the bound settings window (*fig. 6*) where you should enter the lower and upper bound for all the variables chosen as "Initial Guess".
 
-Variables are given checkbox to determine "Determined" and "Initial Guess" and then give entries of Initial guess to corresponding variable. After giving the values as shown in the image below click on the Submit button.<br>
-<p align="center">
-<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Variable_Settings.png" width="600" height="500"/><br>
-</p>
-After clicking the Submit button, user will be directed to the Bound Settings.
-User has to set Lower Bound and Upper bound for the parameters which were given the initial guess.<br>
-<p align="center">
-<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Bound_Settings.png" width="600" height="500"/><br>
-</p>
-After clicking the Submit button processing will be done and the outputs will be observed as follows:
+<div align="center">
+<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Variable_Settings.png" width="500"/>
+<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Bound_Settings.png" width="500"/><br>
+<b>Fig 5:</b> Setting variables &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; <b>Fig 6:</b> Bounding "Initial Guess" variables
+</div>
 
-#### The KL Information Statistics<br>
+Clicking the `Submit` button on the bound setting window will then run the parameter-estimation model. Assuming the modeling runs without any error, the KL information statistics will be displayed (*fig. 7*). After viewing the statistics, close the window to view the estimated parameters with their confidence limits (*fig. 8*)
 
-<p align="center">
-<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/KL-Information-Statistics.png" width="600" height="500"/><br>
-</p>
-
-#### The estimated parameters with their confidence limits<br>
-
-<p align="center">
-<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Parameter_Estimation.png" width="600" height="500"/><br>
-</p>
+<div align="center">
+<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/KL-Information-Statistics.png" width="500"/>
+<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Parameter_Estimation.png" width="500"/> <br>
+<b>Fig 7:</b> KL Information Statistics &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; <b>Fig 8:</b> Estimated parameters and their confidence limits
+</div>
 
 ## Video
 [Watch the video!](https://www.youtube.com/watch?v=yitUJjIjMNo&t)
