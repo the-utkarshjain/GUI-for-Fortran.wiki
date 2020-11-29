@@ -32,11 +32,25 @@ There are five buttons provided for the user to provide the files and process th
 
 In addition to this, the data can also be changed within the GUI. Go to the `Edit Variables` or `Experimental Data` tab and change the data as per your requirement. Once all the necessary updates are made, press the `Run/Refresh` button to refresh the output.
 
-### 2.2 Backward Modeling
-We love agile! <br />
-This feature is planned in the next sprint. 
+### 2.2 Parameter Estimation
+
+![Initial Window of GUI](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/First_Image.png)<br>
+After pressing Next we will obtain the next GUI window "Plotter/Optimiser GUI"
+After clicking "Run Refresh" graphs with initially selected mode will be plotted<br>
+![Plotted graph with initially selected mode](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Experimental_Plot.png)<br>
+
+editable base concentration values and timestamp values data. Then press run refresh button to plot data with new data after altering the values.
+2nd Part of GUI:  PE Mode(Parameter Estimation mode)  
+Variables are given checkbox to determine "Determined" and "Initial Guess" and then give entries to corresponding checkbox. <br>
+![Checkbox entries](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Variable_Settings.png)<br>
+After Clicking the Submit button, user will be directed to the Bound Settings.
+User has to set Lower Bound and Upper bound for the parameters which were given the initial guess.<br>
+![Bound settings](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Bound_Settings.png)<br>
+After clicking the submit button processing will be done and the outputs will be observed as follows.
+The KL Information Statistics<br>
+![KL Information Statistics](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/KL-Information-Statistics.png)<br>
+The estimated parameters with their confidence limits<br>
+![Parameters](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Parameter_Estimation.png)
 
 ## Video
 [Watch the video!](https://www.youtube.com/watch?v=yitUJjIjMNo&t)
-
-
