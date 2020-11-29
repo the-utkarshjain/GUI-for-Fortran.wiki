@@ -12,7 +12,7 @@ It should contain a GUI which:
 The application should also provide the functionality to save the project in a different folder whose name would be given by the user.
 
 
-## Backward Modeling
+## Parameter Estimation
 We love agile! <br />
 This feature is a part of our next sprint. The requirements document would be updated soon.
 
