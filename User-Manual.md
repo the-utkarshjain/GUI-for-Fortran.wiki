@@ -9,7 +9,7 @@ GUI-for-Fortran is a simple and easy to use application to run forward/backward 
 
 ## 2. First Part of GUI: Forward Modelling
 ## 2.1 Initial Window
-The Initial Window offers users five modes of different solute transport models. The user has to select the mode and has to give input to the non-default values.
+The Initial Window offers users five modes of different solute transport models namely `ADE`, `MIM`, `MPNE`, `DADE` and `TPNE`. The user has to select the mode and has to give input to the non-default values.
 The predefined values are shown in green color and can not be edited by the user.
 Or the user can also select the "Fill Automatically" option which will fill raw values or initial guess values providing a starting point for the users. <br>
 <p align="center">
