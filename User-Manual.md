@@ -11,39 +11,51 @@ GUI-for-Fortran is a simple and easy to use application to run forward/backward 
 ## 1. Initial Window
 The Initial Window offers users five modes of different solute transport models. The user has to select the mode and has to give input to the non-default values.
 The predefined values are shown in green color and can not be edited by the user.
-Or the user can also select the "Fill Automatically" option which will fill raw values or initial guess values providing a starting point for the users. 
-![Initial Window of GUI](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/First_Image.png)<br>
+Or the user can also select the "Fill Automatically" option which will fill raw values or initial guess values providing a starting point for the users. <br>
+<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/First_Image.png" width="600" height="500"/><br>
+
 After clicking the "Next" button user will be directed to the "Plotter/Optimiser GUI" window.
 The Window is divided into a total of five tabs to show the output: Experimental Plot, Simulation Plot, Dual Plot, Edit Variables, Experimental Data
 
 1. **Experimental Plot**:  Shows the  Concentration-Time Graphs of the experimental data.
 2. **Simulation Plot**: Shows the  Concentration-Time Graphs of the simulated data.
 3. **Dual Plot**: Shows a combined experimental and simulation plot for easy comparison.
-4. **Edit Variables**: Provides an editor where the user can search a particular variable and modify its value.
-5. **Experimental Data**: Provides the functionality to edit the timestamps and base values. Also allows copy-pasting data from outside.
+4. **Experimental Data**: Provides the functionality to edit the timestamps and base values. Also allows copy-pasting data from outside.
 
 The Input files and exe file addresses are set as default and the GUI also provides a log window that displays the logs generated during runtime to keep the user updated with any process occurrence in real-time.
 
 There are two buttons provided for the user to execute files and obtain plots and to switch to Parameter Estimation mode. The functionality of each button is as follows:
 
-`Run/Refresh`: Press this button to update the graphs and variables the values after uploading/modifying the data.
+`Run/Refresh`: Press this button to update the graphs and variables the values after uploading/modifying the data corresponding to the mode initially selected by the user.<br>
 `PE Mode`: To edit parameters.
 
 After clicking "Run Refresh" graphs with initially selected mode will be plotted<br>
-![Plotted graph with initially selected mode](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Experimental_Plot.png)<br>
+
+<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Experimental_Plot.png" width="600" height="500"/><br>
 
 editable base concentration values and timestamp values data. Then press run refresh button to plot data with new data after altering the values.
 2nd Part of GUI:  PE Mode(Parameter Estimation mode)  
+<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Experimental_Data.png" width="600" height="500"/><br>
+
+
 Variables are given checkbox to determine "Determined" and "Initial Guess" and then give entries to corresponding checkbox. <br>
-![Checkbox entries](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Variable_Settings.png)<br>
+
+<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Variable_Settings.png" width="600" height="500"/><br>
+
 After Clicking the Submit button, user will be directed to the Bound Settings.
 User has to set Lower Bound and Upper bound for the parameters which were given the initial guess.<br>
-![Bound settings](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Bound_Settings.png)<br>
+
+<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Bound_Settings.png" width="600" height="500"/><br>
+
 After clicking the submit button processing will be done and the outputs will be observed as follows.
 The KL Information Statistics<br>
-![KL Information Statistics](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/KL-Information-Statistics.png)<br>
+
+<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/KL-Information-Statistics.png" width="600" height="500"/><br>
+
 The estimated parameters with their confidence limits<br>
-![Parameters](https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Parameter_Estimation.png)
+
+<img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Parameter_Estimation.png" width="600" height="500"/><br>
+
 
 ## Video
 [Watch the video!](https://www.youtube.com/watch?v=yitUJjIjMNo&t)
