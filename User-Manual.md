@@ -7,7 +7,7 @@ GUI-for-Fortran is a simple and easy to use application to run forward/backward 
 3. Open a terminal and execute with `python gui_main.py` (python version >= 3.7)
 4. The application window will appear on the screen.
 
-## 2. User Interface Description
+## 2. First Part of GUI: Forward Modelling
 ## 2.1 Initial Window
 The Initial Window offers users five modes of different solute transport models. The user has to select the mode and has to give input to the non-default values.
 The predefined values are shown in green color and can not be edited by the user.
@@ -41,23 +41,28 @@ Go to the `Experimental Data` tab and change the base concentration values and t
 <p align="center">
 <img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Experimental_Data.png" width="600" height="500"/><br>
 </p>
-##2.3 2nd Part of GUI:  PE Mode(Parameter Estimation mode)  
 
-Variables are given checkbox to determine "Determined" and "Initial Guess" and then give entries to corresponding checkbox. <br>
+## 3. Second Part of GUI:  PE Mode(Parameter Estimation mode)  
+
+Variables are given checkbox to determine "Determined" and "Initial Guess" and then give entries of Initial guess to corresponding variable. After giving the values as shown in the image below click on the Submit button.<br>
 <p align="center">
 <img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Variable_Settings.png" width="600" height="500"/><br>
 </p>
-After Clicking the Submit button, user will be directed to the Bound Settings.
+After clicking the Submit button, user will be directed to the Bound Settings.
 User has to set Lower Bound and Upper bound for the parameters which were given the initial guess.<br>
 <p align="center">
 <img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Bound_Settings.png" width="600" height="500"/><br>
 </p>
-After clicking the submit button processing will be done and the outputs will be observed as follows.
-The KL Information Statistics<br>
+After clicking the Submit button processing will be done and the outputs will be observed as follows:
+
+#### The KL Information Statistics<br>
+
 <p align="center">
 <img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/KL-Information-Statistics.png" width="600" height="500"/><br>
 </p>
-The estimated parameters with their confidence limits<br>
+
+#### The estimated parameters with their confidence limits<br>
+
 <p align="center">
 <img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Parameter_Estimation.png" width="600" height="500"/><br>
 </p>
