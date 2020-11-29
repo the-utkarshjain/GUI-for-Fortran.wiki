@@ -76,4 +76,4 @@ In case you face any difficulty or need additional support, please contact us at
 You can also opt to open an issue at our [issues page](https://github.com/the-utkarshjain/GUI-for-Fortran/issues).
 
 # Video
-[Watch the video!](https://www.youtube.com/watch?v=yitUJjIjMNo&t)
+Want to see a live working video? [Here's the link!](https://www.youtube.com/watch?v=mCEPoadt3kc&feature=youtu.be)
