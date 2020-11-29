@@ -1,15 +1,6 @@
-Welcome to the GUI-for-Fortran application. This document will walk you through the installation procedure and the application user interface.
+Welcome to the GUI-for-Fortran application. This document will walk you through the installation procedure and the application user interface, assuming you have already installed the software following the instructions as described in the [installation guide](https://github.com/the-utkarshjain/GUI-for-Fortran/wiki/Installation-Guide).
 
-# 1. Installation Guide
-**NOTE:** This application is meant to run only on windows. No other OS is supported.
-1. Clone this repo: `git clone https://github.com/the-utkarshjain/GUI-for-Fortran.git`
-2. Navigate to **GUI-for-Fortran** folder in your terminal.
-3. Run: `pip install requirements.txt`
-3. Run: `python gui_main.py` (python version >= 3.7)
-4. The application window will appear on the screen.
-
-# 2. User Interface
-## 2.1 Getting Started - Mode Selection
+# 1. Getting Started - Mode Selection
 Once your application is up and running, this is the first page you will see. This starting page offers you five different modes to choose from.
 <p align="center">
 <img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/First_Image.png" width="550"/><br>
@@ -20,7 +11,7 @@ Each mode has its own set of pre-defined default values (**colored in green**) w
 
 After clicking the "Next" button you will be directed to the "Plotter/Optimiser GUI" console where you can run the modeling.
 
-## 2.2 Plotter/Optimiser GUI
+# 2. Plotter/Optimiser GUI
 Assuming you provided all the values in the previous step, which if you don't will show an error message, you will be directed to the plotter/optimizer console (*fig. 2*). There are two buttons provided for the user to run forward and parameter-estimation modeling. The functionality of each button is as follows:
 
 1. `Run/Refresh`: Pressing this button would run forward modeling.
@@ -33,7 +24,7 @@ In addition to this, there is a log window at the bottom of the console which di
 <b>Fig 2: </b> Plotter/Optimizer Console
 </p>
 
-### 2.2.1 Forward Modeling
+## 1.1 Forward Modeling
 
 The console is divided into a total of four tabs: three to display the output and the remaining one for editing the time-series data. Description for each tab is as follows: 
 1. **Experimental Plot**:  Shows the  Concentration-Time Graphs of the experimental data.
@@ -50,7 +41,7 @@ Pressing the `Run/Refresh` button would run the forward modeling. All the genera
 |---|---|
 |  <div align="center"><b>Fig 3:</b> Tab displaying time-series plot</div> |  <div align="center"><b>Fig 4:</b> Variable editing tab</div> |
 
-## 2.2.3. Parameter Estimation  
+## 1.2 Parameter Estimation  
 
 As soon as you press the `PE Mode` on the Plotter/Optimizer console a variable setting window (*fig. 5*) will show up in front of you. Each displayed variable is given a checkbox from which you must choose "Determined" or "Initial Guess". For all the variables selected as "Initial Guess", you must provide an initial guess. After clicking the `Submit` button, you will be directed to the bound settings window (*fig. 6*) where you should enter the lower and upper bound for all the variables chosen as "Initial Guess".
 
