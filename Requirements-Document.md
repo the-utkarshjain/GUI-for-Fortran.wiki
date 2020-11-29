@@ -13,8 +13,10 @@ The application should also provide the functionality to save the project in a d
 
 
 ## Parameter Estimation
-We love agile! <br />
-This feature is a part of our next sprint. The requirements document would be updated soon.
-
-  
-
+Should provide a button to run the parameter-estimation model.
+*On pressing the button it should display a window with the optio of choosing different variables as "DEtermined or "Intial Guess".
+* Values of intial guesses need to be provided by the user before proceeding.
+* After this, the user should be asked to fill the upper and lower bound for all the "Intial Guess" variables.
+* After filling the bound values, the user should be asked to press the submit button.
+* Should generate a test.rec file which contains the estimated parameter values and K-L statistics information on successful execution of the model.
+* Should also display these values on two separate windows.
