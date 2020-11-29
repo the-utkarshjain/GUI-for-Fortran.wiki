@@ -1,26 +1,24 @@
-This software has two parts: Forward Modeling, and Parameter Estimation.
-Display a window to show the following models which contains few default values and requests for other values.
+The software should present five modes at the beginning, each with its own set of pre-defined default values. The five modes are:
 * ADE
 * MIM
 * MPNE
 * DADE
 * TPNE
 
-## Forward Modelling
-Should provide an interface for running a FORTRAN executable and plotting the output.
-It should contain a GUI which:
-* Prompts the user to select input files.
-* Edit the parameters in the input file from within the GUI.
-* Select and run the FORTRAN executable.
-* Display an individual concentration-time graph of the experimental and simulated data.
-* Display a combined concentration-time graph of the experimental and simulated data.
+The user should enter all the remaining unset values. After this, the user should be able to execute forward/parameter-estimation modeling and visualize the results.
 
-The application should also provide the functionality to save the project in a different folder whose name would be given by the user.
+### Forward Modelling
+Given the input files and the executable, the user should be able to run forward modeling within the GUI.
+Using the GUI, the user should be able to do the following:
+* Re-run modeling multiple times.
+* Edit the parameters in the input file.
+* View individual concentration-time graph of the experimental and simulated data.
+* View a combined concentration-time graph of the experimental and simulated data.
 
-## Parameter Estimation
-Should provide a button to run the parameter-estimation model.
-* Display a window with the option of choosing different variables as "Determined or "Intial Guess".
-* Values of intial guesses need to be provided by the user before proceeding.
-* Display a window to ask the user to fill the upper and lower bound for all the "Intial Guess" variables.
-* Generate a test.rec file which contains the estimated parameter values and K-L statistics information on successful execution of the model.
-* Display estimated parameter values and K-L statistics information in two separate windows.
+### Parameter Estimation
+Given the input files and the executable, the user should be able to run the parameter-estimation modeling within the GUI.
+Using the GUI, the user should be able to do the following:
+* Select a set of different variables as "Determined or "Initial Guess".
+* Give the initial guesses for the variables selected as "Initial Guess". Values of "Determined" variables should be picked directly from the input file.
+* Give the upper and lower bound for all the "Initial Guess" variables.
+* View the generated output i.e estimated parameter values and K-L statistics information.
