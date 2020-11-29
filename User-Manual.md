@@ -1,4 +1,4 @@
-Welcome to the GUI-for-Fortran application. This document will walk you through the installation procedure and the application user interface, assuming you have already installed the software following the instructions as described in the [installation guide](https://github.com/the-utkarshjain/GUI-for-Fortran/wiki/Installation-Guide).
+Welcome to the GUI-for-Fortran application. This document will walk you through the application user interface, assuming you have already installed the software following the instructions as described in the [installation guide](https://github.com/the-utkarshjain/GUI-for-Fortran/wiki/Installation-Guide).
 
 # 1. Getting Started - Mode Selection
 Once your application is up and running, this is the first page you will see. This starting page offers you five different modes to choose from.
