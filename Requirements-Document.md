@@ -17,6 +17,6 @@ Should provide a button to run the parameter-estimation model.
 * On pressing the button it should display a window with the option of choosing different variables as "Determined or "Intial Guess".
 * Values of intial guesses need to be provided by the user before proceeding.
 * After this, display a window to ask the user to fill the upper and lower bound for all the "Intial Guess" variables.
-* After filling the bound values, show a submit button which is to be submitted byt eh user.
+* After filling the bound values, show a submit button which is to be submitted by the user.
 * Should generate a test.rec file which contains the estimated parameter values and K-L statistics information on successful execution of the model.
-* Should also display these values on two separate windows.
+* Should also display these values in two separate windows.
