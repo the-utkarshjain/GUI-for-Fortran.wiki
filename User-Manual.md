@@ -12,8 +12,9 @@ GUI-for-Fortran is a simple and easy to use application to run forward/backward 
 The Initial Window offers users five modes of different solute transport models. The user has to select the mode and has to give input to the non-default values.
 The predefined values are shown in green color and can not be edited by the user.
 Or the user can also select the "Fill Automatically" option which will fill raw values or initial guess values providing a starting point for the users. <br>
+<p align="center">
 <img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/First_Image.png" width="600" height="500"/><br>
-
+</p>
 After clicking the "Next" button user will be directed to the "Plotter/Optimiser GUI" window.
 
 ## 2.2 "Plotter/Optimiser GUI" window
@@ -32,35 +33,34 @@ There are two buttons provided for the user to execute files and obtain plots an
 `PE Mode`: To edit parameters.
 
 After clicking "Run Refresh" graphs with initially selected mode will be plotted<br>
-
+<p align="center">
 <img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Experimental_Plot.png" width="600" height="500"/><br>
-
+</p>
 In addition to this, the data can also be changed within the GUI. 
 Go to the `Experimental Data` tab and change the base concentration values and timestamp values data as per your requirement. Once all the necessary updates are made, press the `Run/Refresh` button to plot the output with the required data.
-
+<p align="center">
 <img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Experimental_Data.png" width="600" height="500"/><br>
-
+</p>
 ##2.3 2nd Part of GUI:  PE Mode(Parameter Estimation mode)  
 
-
 Variables are given checkbox to determine "Determined" and "Initial Guess" and then give entries to corresponding checkbox. <br>
-
+<p align="center">
 <img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Variable_Settings.png" width="600" height="500"/><br>
-
+</p>
 After Clicking the Submit button, user will be directed to the Bound Settings.
 User has to set Lower Bound and Upper bound for the parameters which were given the initial guess.<br>
-
+<p align="center">
 <img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Bound_Settings.png" width="600" height="500"/><br>
-
+</p>
 After clicking the submit button processing will be done and the outputs will be observed as follows.
 The KL Information Statistics<br>
-
+<p align="center">
 <img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/KL-Information-Statistics.png" width="600" height="500"/><br>
-
+</p>
 The estimated parameters with their confidence limits<br>
-
+<p align="center">
 <img src="https://github.com/the-utkarshjain/GUI-for-Fortran/blob/master/LAP_GUI_Images/Parameter_Estimation.png" width="600" height="500"/><br>
-
+</p>
 
 ## Video
 [Watch the video!](https://www.youtube.com/watch?v=yitUJjIjMNo&t)
