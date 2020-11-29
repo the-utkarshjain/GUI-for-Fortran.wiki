@@ -24,7 +24,7 @@ In addition to this, there is a log window at the bottom of the console which di
 <b>Fig 2: </b> Plotter/Optimizer Console
 </p>
 
-## 1.1 Forward Modeling
+## 2.1 Forward Modeling
 
 The console is divided into a total of four tabs: three to display the output and the remaining one for editing the time-series data. Description for each tab is as follows: 
 1. **Experimental Plot**:  Shows the  Concentration-Time Graphs of the experimental data.
@@ -41,7 +41,7 @@ Pressing the `Run/Refresh` button would run the forward modeling. All the genera
 |---|---|
 |  <div align="center"><b>Fig 3:</b> Tab displaying time-series plot</div> |  <div align="center"><b>Fig 4:</b> Variable editing tab</div> |
 
-## 1.2 Parameter Estimation  
+## 2.2 Parameter Estimation  
 
 As soon as you press the `PE Mode` on the Plotter/Optimizer console a variable setting window (*fig. 5*) will show up in front of you. Each displayed variable is given a checkbox from which you must choose "Determined" or "Initial Guess". For all the variables selected as "Initial Guess", you must provide an initial guess. After clicking the `Submit` button, you will be directed to the bound settings window (*fig. 6*) where you should enter the lower and upper bound for all the variables chosen as "Initial Guess".
 
