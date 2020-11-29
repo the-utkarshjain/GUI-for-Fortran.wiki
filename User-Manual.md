@@ -18,7 +18,7 @@ Or the user can also select the "Fill Automatically" option which will fill raw 
 After clicking the "Next" button user will be directed to the "Plotter/Optimiser GUI" window.
 
 ## 2.2 "Plotter/Optimiser GUI" window
-The Window is divided into a total of four tabs to show the output: Experimental Plot, Simulation Plot, Dual Plot, Edit Variables, Experimental Data
+The Window is divided into a total of four tabs to show the output: Experimental Plot, Simulation Plot, Dual Plot and Experimental Data
 
 1. **Experimental Plot**:  Shows the  Concentration-Time Graphs of the experimental data.
 2. **Simulation Plot**: Shows the  Concentration-Time Graphs of the simulated data.
